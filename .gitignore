@@ -1,0 +1,18 @@
+# OS/IDE
+
+*.log
+error_log
+.vscode/
+.idea/
+
+# Env & secrets
+.env
+.env.local
+config/*secrets*.php
+
+# Caches/uploads
+backup/
+Qr_imgs/
+*.sqlite-journal
+* geo_*.json
+qr.db
